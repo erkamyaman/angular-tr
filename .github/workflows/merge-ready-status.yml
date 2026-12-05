@@ -11,6 +11,6 @@ jobs:
   status:
     runs-on: ubuntu-latest
     steps:
-      - uses: angular/dev-infra/github-actions/unified-status-check@6a54b1f6636c00be7b9c3fa5928da87df48ff9a0 # main
+      - uses: angular/dev-infra/github-actions/unified-status-check@923659393f9a36c7ff5d37a2a1fdb805e4fa7bb0 # main
         with:
           angular-robot-key: ${{ secrets.ANGULAR_ROBOT_PRIVATE_KEY }}
