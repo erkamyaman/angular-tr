@@ -17,6 +17,9 @@
 
 <hr>
 
+> [!IMPORTANT]
+> **Kripto token yok.** Bu projenin bir coin'i ya da token'ı yok ve hiçbir zaman olmayacak. Bu projenin ya da benim adımı kullanan her token (örneğin pump.fun'da) benim değil: ben oluşturmadım, desteklemiyorum ve ondan para almıyorum. Satın almayın.
+
 ## Hakkında
 
 Bu repo, Angular'ın resmi dokümantasyonunun (`adev`) Türkçe çevirisini barındırır. Derlenen site [angular-docs.tr](https://angular-docs.tr/) adresinde yayınlanır ve Angular'ın resmi Topluluk Çevirileri (Community Translations) listesinde yer alır.
